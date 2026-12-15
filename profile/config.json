@@ -1,0 +1,115 @@
+{
+  "username": "prashaPS",
+  "shortName": "PRASHA",
+  "fullName": "Prasha Singh",
+  "role": "Cyber Security Engineering · AppSec, Threat Detection & Secure Backends",
+  "location": "India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building ARIA — ML, deep learning & LLM intrusion detection",
+      "date": "2026-12"
+    },
+    {
+      "message": "Researching SRM-CNN image steganalysis & forensic detection",
+      "date": "2026-12"
+    },
+    {
+      "message": "Shipped AegisGuard security posture auditor & Phoenix Portal",
+      "date": "2026-11"
+    },
+    {
+      "message": "Started Cyber Security Engineering & GitHub journey",
+      "date": "2023-10"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "TensorFlow", "slug": "tensorflow" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Rust", "slug": "rust" },
+    { "name": "Tauri", "slug": "tauri" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Nginx", "slug": "nginx" },
+    { "name": "SQLite", "slug": "sqlite" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Linux", "slug": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "ARIA-Intrusion-Detection-System",
+      "url": "https://github.com/prashaPS/ARIA-Intrusion-Detection-System",
+      "description": "AI-driven Intrusion Detection System combining ML, deep learning, and LLMs for real-time network threat detection.",
+      "language": "Python",
+      "languageColor": "#5E8B7E",
+      "tags": ["ML / DL", "LLMs", "Network IDS"]
+    },
+    {
+      "name": "AegisGuard",
+      "url": "https://github.com/prashaPS/AegisGuard",
+      "description": "Multi-layer application & cloud security posture auditor with automated checks and a hardened dashboard.",
+      "language": "Python",
+      "languageColor": "#D46A84",
+      "tags": ["FastAPI", "AppSec", "Audit"]
+    },
+    {
+      "name": "Image-Steganalysis-Detection-ML",
+      "url": "https://github.com/prashaPS/Image-Steganalysis-Detection-ML",
+      "description": "Deep-learning image steganalysis detector & StegoSentinel dashboard using 18-channel SRM residuals and TLU-CNN.",
+      "language": "Python",
+      "languageColor": "#C97A57",
+      "tags": ["TensorFlow", "OpenCV", "Flask"]
+    },
+    {
+      "name": "AI-MAX",
+      "url": "https://github.com/prashaPS/AI-MAX",
+      "description": "100% offline AI speech-to-text desktop app powered by local Whisper, Parakeet V3, and Silero VAD.",
+      "language": "Rust",
+      "languageColor": "#C6954B",
+      "tags": ["Tauri", "Whisper", "TypeScript"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "handle": "@prashaPS",
+      "url": "https://github.com/prashaPS"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "handle": "in/prasha18",
+      "url": "https://www.linkedin.com/in/prasha18"
+    }
+  ],
+  "theme": {
+    "name": "earthy-rose",
+    "light": {
+      "card": "#FAF7F2",
+      "surface": "#F1EAE0",
+      "border": "#DDD2C2",
+      "text": "#25201C",
+      "muted": "#72655B",
+      "squares": ["#E7DDD0", "#DFC2B5", "#D68E87", "#D45D80", "#9E3156"],
+      "portrait": ["#E7DDD0", "#F6E2DA", "#EBC1B5", "#DA938D", "#BE6472", "#8E3D53", "#4B262F"],
+      "accents": ["#D45D80", "#5E8B7E", "#C97A57", "#C6954B", "#6B7E96"]
+    },
+    "dark": {
+      "card": "#141210",
+      "surface": "#1F1B18",
+      "border": "#362E28",
+      "text": "#F5EFE8",
+      "muted": "#A99C90",
+      "squares": ["#26211D", "#543732", "#8F4E5A", "#D9668C", "#FF8FB6"],
+      "portrait": ["#26211D", "#3F2D29", "#65403E", "#91545D", "#C36C82", "#E994A9", "#F9D6DF"],
+      "accents": ["#F27CA2", "#7DB39F", "#E08E6D", "#DFB168", "#8BA4C2"]
+    }
+  }
+}
